@@ -1,30 +1,39 @@
-# Projeto Netuno RPG
+<div align="center">
 
-## Este projeto faz parte de um processo seletivo da empresa Fasters o qual recebi o desafio de construir uma aplicação web que permite aos usuários criar e gerenciar personagens para um jogo de RPG fictício chamado "Warrior's".
+# ⚔️ Warrior's · Netuno RPG
 
-### Este é um projeto desenvolvido utilizando HTML, CSS e JavaScript. O sistema inclui as seguintes funcionalidades:
-- *Cadastro de usuário com validação de idade e confirmação de senha*
-- *Armazenamento dos dados de cadastro no localStorage do navegador, para persistir as informações do login criado*
-- *Login com verificação de email e senha*
-- *Limite de tentativas de login antes do fechamento do jogo*
-- *Seleção de Personagem, classe, características e montaria com exibição de informações específicas*
+Aplicação web para criar e gerenciar personagens de um RPG fictício, com cadastro, login e escolha de classe, características e montaria.
 
-### Este projeto aplica diversas teorias e conceitos de programação, incluindo:
+<img src="https://img.shields.io/badge/HTML5-14151f?style=for-the-badge&logo=html5&logoColor=ff5fa2" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-14151f?style=for-the-badge&logo=css&logoColor=60a5fa" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-14151f?style=for-the-badge&logo=javascript&logoColor=ffb86b" alt="JavaScript" />
 
-- *Manipulação do DOM*: Utilização do JavaScript para interagir com os elementos HTML e atualizar a interface do usuário com base nas ações do usuário.
-- *LocalStorage*: Armazenamento dos dados de cadastro do usuário no navegador utilizando o localStorage, permitindo que os dados persistam entre sessões.
-- *Validação de Dados*: Verificação da idade do usuário para garantir que ele seja maior de 18 anos e confirmação de senha para evitar erros de digitação.
-- *Controle de Fluxo*: Uso de estruturas de controle de fluxo, como condicionais e loops, para controlar o comportamento do sistema com base nas ações do usuário.
+<br/><br/>
 
-### Como Executar o Projeto
+<a href="https://euagnes.github.io/Netuno-RPG/"><img src="https://img.shields.io/badge/Jogar%20agora-ff5fa2?style=for-the-badge&logo=githubpages&logoColor=0d0e14" alt="Jogar agora" /></a>
 
-##### Para executar o projeto, basta baixar os arquivos HTML, CSS e JavaScript e abri-los em um navegador web ou abrir pelo link abaixo.
+</div>
 
+---
 
-###  Jogue Warrior's:
-### https://euagnes.github.io/Netuno-RPG/
+> Desafio técnico do processo seletivo **Netuno** (Fasters Soluções em Tecnologia).
 
-## ScreenShot
+## ✨ Funcionalidades
 
+- **Cadastro de usuário** com validação de idade (18+) e confirmação de senha
+- **Login** com verificação de e-mail e senha e limite de tentativas
+- **Persistência no navegador** com `localStorage`, mantendo a conta entre sessões
+- **Criação de personagem**: escolha de personagem, classe, características e montaria, com as informações de cada opção
 
-![imagem do jogo](https://i.ibb.co/gMWHr3H/Warrior-s.png)
+## 🧠 Conceitos aplicados
+
+| Conceito | Onde aparece |
+|---|---|
+| Manipulação do DOM | Telas e informações atualizadas conforme as escolhas do usuário |
+| `localStorage` | Dados de cadastro salvos no navegador |
+| Validação de dados | Idade mínima e confirmação de senha |
+| Controle de fluxo | Tentativas de login e navegação entre etapas |
+
+## ▶️ Como rodar
+
+Acesse o [link publicado](https://euagnes.github.io/Netuno-RPG/) ou baixe os arquivos e abra o `index.html` no navegador.
